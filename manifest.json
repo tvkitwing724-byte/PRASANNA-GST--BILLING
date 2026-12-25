@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Medieval Battle Stadium Builder",
+    "description": "Builds a large medieval PvP stadium around the player using /function stadium/build.",
+    "uuid": "83fd048c-dffa-4e63-8534-db79bdeb4a33",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "1b42c0f5-4e2d-4c89-a99a-d2e38950c93a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
