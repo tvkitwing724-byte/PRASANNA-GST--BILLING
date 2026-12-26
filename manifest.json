@@ -1,29 +1,21 @@
 {
-  "format_version": 2,
-  "header": {
-    "name": "Medieval Battle Stadium Builder",
-    "description": "Builds a large medieval PvP stadium around the player using /function stadium/build.",
-    "uuid": "83fd048c-dffa-4e63-8534-db79bdeb4a33",
-    "version": [
-      1,
-      0,
-      0
-    ],
-    "min_engine_version": [
-      1,
-      20,
-      0
-    ]
-  },
-  "modules": [
+  "name": "PRASANNA GST BILLING",
+  "short_name": "PRASANNA GST",
+  "description": "Create GST tax invoices, manage customers and items, view monthly GST reports, and export backups.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
     {
-      "type": "data",
-      "uuid": "1b42c0f5-4e2d-4c89-a99a-d2e38950c93a",
-      "version": [
-        1,
-        0,
-        0
-      ]
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }
